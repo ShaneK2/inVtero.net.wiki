@@ -1,5 +1,31 @@
 #Memory dumping like a BOSS
 
+# Support
+
+Everything 64bit long mode since 32bit is weak.  
+
+* OS
+     * 'BSD, Windows: The memory management from platforms that use recursive entries (self map) have an additional level of assurance or indication that can be used for identification.  The OS page table is a configuration that is managed in combination by hardware and software.  
+     * Linux: Linux 3.x-4.x has no recursive/self map entry that can be used.  However in an initial set of testing the consistency between these versions has been somewhat encouraging.  
+
+* Inputs
+     * RAW: We can interpret almost any input format that is not [extent based](http://www.sti.uniurb.it/lattanzi/OS/lezioni/osys-27.slides.pdf) essentially were expecting contiguous allocations for the input that would be found in RAM as so much as it is a less aggressive extent based system defined by memory RUN's.  
+     * DMP: Basic support so far, i.e. no supporting bitmap DMP yet.
+
+# Planned
+
+* Bitmap DMP
+* VMWare < 11 
+* VMWare > 10
+* Windows Patch-guarded kernels
+* Symbols
+* PTE analysis
+      * Isolate Read vs. Write vs. NX 
+* Reloc support
+* automatic PFN Table corrolation
+
+# examples
+
 <a href="http://stackexchange.com/users/c256aad6826f4df5ad238db8a7d52d8d">
 <img src="http://stackexchange.com/users/flair/c256aad6826f4df5ad238db8a7d52d8d.png?theme=dark" width="208" height="58" alt="profile for RandomNickName42 on Stack Exchange, a network of free, community-driven Q&A sites" title="profile for RandomNickName42 on Stack Exchange, a network of free, community-driven Q&A sites">
 </a>
