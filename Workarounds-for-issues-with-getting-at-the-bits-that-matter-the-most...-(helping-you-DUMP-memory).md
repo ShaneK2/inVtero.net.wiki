@@ -1,4 +1,4 @@
-# Dealing with VMWare 
+# Dealing with VMWare (or anything else that has a problem with these inputs (/me looks at @Rekal @Volatility ;)
 An interim solution for dealing with problems in extracting from difficult to analyze .vmem files (the memory file that VMWare uses for Workstation when you suspend/snapshot) can function like this;
 
      Windows 1511>"\Program Files (x86)\VMware\VMware Workstation"\vmss2core -W "Windows 1511-1b05a6a0.vmss"  "Windows 1511-1b05a6a0.vmem"
