@@ -1,0 +1,11 @@
+= Welcome to the inVtero.net wiki!
+:toc:
+:toc-placement!:
+
+toc::[]
+
+== General usages
+https://github.com/ShaneK2/inVtero.net/wiki/inVtero.net[Usage examples]
+
+== Workarounds
+https://github.com/ShaneK2/inVtero.net/wiki/Workarounds-for-issues-with-getting-at-the-bits-that-matter-the-most...-(helping-you-DUMP-memory)[vmss2core -- also; how to override RUN memory descriptor] 
