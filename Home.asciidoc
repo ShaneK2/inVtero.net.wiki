@@ -9,3 +9,6 @@ https://github.com/ShaneK2/inVtero.net/wiki/inVtero.net[Usage examples]
 
 == Workarounds
 https://github.com/ShaneK2/inVtero.net/wiki/Workarounds-for-issues-with-getting-at-the-bits-that-matter-the-most...-(helping-you-DUMP-memory)[vmss2core -- also; how to override RUN memory descriptor] 
+
+== Why do we need integrity in the computer memory forensic analysis field?
+https://github.com/ShaneK2/inVtero.net/wiki/Dumping-Memory-like-a-BOSS[Integrity gives us confidence that we know what were talking about and not just guessing and looking at strings *|grep]
