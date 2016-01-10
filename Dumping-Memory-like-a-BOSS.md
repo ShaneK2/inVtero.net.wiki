@@ -8,7 +8,7 @@ A secondary aspect of the in-memory attack is that (at least on Windows) it is t
 
 ### Straddling
 No not Texas Hold’em straddling, even though the effect of page straddling instructions raises the steaks against our efforts.
-Some pages may be out of memory, which will (almost without exception) result in an instruction which straddles two pages to be the target of a relocation.  
+Some pages may be out of memory (i.e. in the page file, not "paged-in" to memory), which will (almost without exception) result in an instruction which straddles two pages to be the target of a relocation.  
 
 
 | Address        | Bytes        | Instructions  |
