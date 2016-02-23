@@ -1,3 +1,8 @@
+# Current versions actually directly support VMWare 12 created VMEM/VMSS
+This info is handy however to help understand memory run's
+
+
+
 # Dealing with VMWare (or anything else that has a problem with these inputs (/me looks at @Rekal @Volatility ;)
 An interim solution for dealing with problems in extracting from difficult to analyze .vmem files (the memory file that VMWare uses for Workstation when you suspend/snapshot) can function like this;
 
