@@ -4,6 +4,19 @@
 
 toc::[]
 
+= How to use embedded IP for now
+
+Access a python shell with;
+----
+quickdumps python
+----
+
+Then just copy and paste something like scan.py or list.py. 
+
+== What about Volatility support?
+
+Working on it but there are dependency issues with the current IronPython build so I'm sorting out options including moving to onecore.
+
 == General usages
 https://github.com/ShaneK2/inVtero.net/wiki/inVtero.net[Usage examples]
 
