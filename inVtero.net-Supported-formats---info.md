@@ -1,5 +1,3 @@
-#Memory dumping like a BOSS
-
 # Support
 
 * x64 CPU 
