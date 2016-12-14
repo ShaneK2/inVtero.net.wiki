@@ -1,1 +1,0 @@
-Thankfully I have CI setup over at visualstudio.com that reminded me that the submodule I setup for the Reloc integration is sort of FUBAR right now... fixing.
