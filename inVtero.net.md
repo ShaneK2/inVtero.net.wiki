@@ -5,20 +5,20 @@
 * x64 CPU 
 
 * MEMORY IMPORTS
-** XEN
-** VMWare 
-*** Recent 10+ hw compatibility is best
-** DMP 
-*** PAGEDUMP64 FULL Dumps
+ * XEN
+ * VMWare 
+   * Recent 10+ hw compatibility is best
+ * DMP 
+  * PAGEDUMP64 FULL Dumps
 
 * Windows
-** Full windows versions supported by dynamic type generation.  
+ * Full windows versions supported by dynamic type generation.  
 
 * Varying support for
-** BSD, GENERIC
-*** Many/all OS which use self pointer scheme should work
-** Linux
-*** Basic support 
+ * BSD, GENERIC
+  * Many/all OS which use self pointer scheme should work
+ * Linux
+  * Basic support 
 
 # Planned
 * PTE analysis
