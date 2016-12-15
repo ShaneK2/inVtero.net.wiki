@@ -21,7 +21,11 @@ Access a python shell with;
 quickdumps python
 ----
 
-Then just copy and paste something like scan.py or list.py. 
+Then just copy and paste something like analyze.py, scan.py or list.py. 
+
+== Analyze.py is a great set of examples
+It also matches the logical and physical process lists to ensure that there does not exist a hidden process.  Please extend it but in the future will be higher order analytics, pointer/structure type information and integrity checks.
+
 
 == General usages
 https://github.com/ShaneK2/inVtero.net/wiki/inVtero.net[Usage examples]
