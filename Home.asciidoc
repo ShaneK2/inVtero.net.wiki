@@ -27,8 +27,8 @@ Then just copy and paste something like analyze.py, scan.py or list.py.
 It also matches the logical and physical process lists to ensure that there does not exist a hidden process.  Please extend it but in the future will be higher order analytics, pointer/structure type information and integrity checks.
 
 
-== General usages
-https://github.com/ShaneK2/inVtero.net/wiki/inVtero.net[Usage examples]
+== General usages (TYPE SYSTEM)
+https://github.com/ShaneK2/inVtero.net/wiki/inVtero.net/General[Usage examples]
 
 == Workarounds
 https://github.com/ShaneK2/inVtero.net/wiki/Workarounds-for-issues-with-getting-at-the-bits-that-matter-the-most...-(helping-you-DUMP-memory)[vmss2core -- also; how to override RUN memory descriptor] 
