@@ -14,16 +14,13 @@ toc::[]
 * Clone & build quickdumps.  
 ** Nuget used for protobuf-net and other packages may need an update
 
-= How to use embedded IP for now
+= The embedded shell is an IronPython x64 instance and is now the only supported mechanism for CLI use.
 
-Access a python shell with;
-----
-quickdumps python
-----
-
-Then just copy and paste something like analyze.py, scan.py or list.py. 
+== https://github.com/ShaneK2/inVtero.net/blob/master/Scripts/Analyze.py
 
 == Analyze.py is a great set of examples
+Analyze.py is run by default on startup.
+
 It also matches the logical and physical process lists to ensure that there does not exist a hidden process.  Please extend it but in the future will be higher order analytics, pointer/structure type information and integrity checks.
 
 
