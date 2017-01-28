@@ -8,7 +8,7 @@ toc::[]
 
 == Binary Setup
 * Download / run setup from publish.zip => https://github.com/ShaneK2/inVtero.net/blob/master/quickdumps/publish.zip
-** MSDIA registered "regsvr32 msdia120.dll"  (can skip on dev boxes usually already registered)
+** MSDIA registered "regsvr32 msdia140.dll"  (can skip on dev boxes usually already registered)
 
 == Source
 * Clone & build quickdumps.  
