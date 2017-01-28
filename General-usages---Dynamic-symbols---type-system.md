@@ -2,7 +2,7 @@
 
 Microsoft Debug Interface Access (msdia) is used to parse PDB inputs into dynamic language runtime objects for use in Iron Python.
 
-== Using it
+## Using it
 ```python
 _LDR_DATA = proc.xStructInfo("_LDR_DATA_TABLE_ENTRY", _LDR_DATA_ADDR)
         if Verbose:
