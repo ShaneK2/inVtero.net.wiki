@@ -1,12 +1,8 @@
 # We use IronPython so it can call the underlying .NET API directly
 
 Analyze.py in general bootstraps the state.
-
 `
-def QuickSetup(MemoryDump, IgnoreSave = False)
-
-vtero = QuickSetup("my-dump.vmem")
-
+vtero = QuickSetup(my-dump.vmem)
 `
 
 QuickSetup returns a vtero object.  IgnoreState will cause any saved state from previous runs to be backed up.
@@ -41,8 +37,6 @@ _KPRCB  len: 0x6900
 
 
 `
-
-```py
 #
 # Windows POOL traversal
 #
@@ -107,19 +101,17 @@ ServiceDescriptor entry: fffff800bd6fce30 [NtUnmapViewOfSection]
 # pretty print symbols matching string
 #########################################################################
 def SymList(proc, MatchString):
-`
 
-```py
 #
 # Used with a vtero object
 # p = GetProc(vtero, "chrome.exe")
 #
 def GetProc(v, str, prev = None):
-`
 
-Various print output
 
-```py
+#Various print output
+
+
 # Display Symbols
 # ds(p, 0x123)
 #
