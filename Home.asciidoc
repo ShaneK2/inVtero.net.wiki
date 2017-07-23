@@ -4,7 +4,7 @@
 * Download / run setup from publish.zip => https://github.com/ShaneK2/inVtero.net/blob/master/quickdumps/publish.zip
 ** MSDIA registered "regsvr32 msdia140.dll"  (can skip on dev boxes usually already registered)
 
-https://github.com/ShaneK2/inVtero.net/wiki/Golden-Virtual-Machine-Protection----Agentless-memory-integrity-monitoring[Setting up integrity monitoring]
+https://github.com/ShaneK2/inVtero.net/wiki/Golden-Virtual-Machine-Protection----Agentless-memory-integrity-monitoring[Setting up agentless integrity monitoring]
 
 https://github.com/ShaneK2/inVtero.net/wiki/Checking-a-snapshot----(example-7941024-total-hash-checks,-7940942-were-verified-as-secure-99.999%25)[Monitor a snapshot]
 
