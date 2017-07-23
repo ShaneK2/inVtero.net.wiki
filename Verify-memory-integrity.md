@@ -1,6 +1,8 @@
 # It only takes a minute at MOST!
 Verify with bitmaps is very fast. Below we scanned Windows 10x64 to the tune of almost 8MILLION individual hash checks in just over 1 minute.
 
+(example below 7941024 total hash checks, 7940942 were verified as secure 99.999%)
+
 After you have run through DBLoad.py. You are ready to verify any system running the software you have compiled into you're database.
 
 # VadVerifyDump.py (point it at your .vmem, xen (xl dump) or pagedump(blue screen))  I'll support more formats over time but you can also convert images with other tools.
