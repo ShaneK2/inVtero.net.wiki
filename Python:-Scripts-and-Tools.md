@@ -2,8 +2,11 @@
 
 Analyze.py in general bootstraps the state.
 
-`py
+`
 def QuickSetup(MemoryDump, IgnoreSave = False)
+
+vtero = QuickSetup("my-dump.vmem")
+
 `
 
 QuickSetup returns a vtero object.  IgnoreState will cause any saved state from previous runs to be backed up.
