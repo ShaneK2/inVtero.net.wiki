@@ -2,7 +2,7 @@
 
 Analyze.py in general bootstraps the state.
 
-```py
+`py
 def QuickSetup(MemoryDump, IgnoreSave = False)
 `
 
