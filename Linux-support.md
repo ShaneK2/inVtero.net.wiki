@@ -45,7 +45,7 @@ https://pdb2json.azurewebsites.net/api/typedef/_EPROCESS?guid={dda812f4-ac28-426
 
 ### Script to make dt calls (dt.sh) below
 
-This script ([dt.sh](https://github.com/ShaneK2/inVtero.net/blob/master/dt.sh)) will automate getting parameters and make web request.  
+This script ([dt.sh](https://github.com/ShaneK2/inVtero.net/blob/master/Scripts/dt.sh)) will automate getting parameters and make web request.  
 
 dt.sh -i [any.exe] -t [_SOME_TYPEDEF]
 dt.sh -i [any.exe] -X Ki\*
