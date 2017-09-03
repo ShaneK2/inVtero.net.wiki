@@ -1,5 +1,8 @@
 # ALL symbols from Microsoft symbol server are available.
 
+This bash script ([dt.sh](https://github.com/ShaneK2/inVtero.net/blob/master/Scripts/dt.sh)) automates JSON symbol extraction.  
+
+
 ## Use LLVM-TOOLS from command line to find parameters to query server
 
 For any binary PE (DLL/EXE/SYS) LLVM has support to emit a (JSON) structure that has the required calling data.
